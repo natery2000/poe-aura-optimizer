@@ -1,4 +1,6 @@
 {
-  "plugins": ["@babel/plugin-proposal-optional-chaining"],
-  "presets": ["@babel/preset-react", "@babel/preset-env"]
+  "presets": [
+    ["@babel/preset-react", { "runtime": "classic" }],
+    "@babel/preset-env"
+  ]
 }
